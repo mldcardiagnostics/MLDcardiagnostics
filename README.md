@@ -1,16 +1,14 @@
-## Hi there 👋
+MLD Car Diagnostics
 
-<!--
-**mldcardiagnostics/MLDcardiagnostics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Official web platform for MLD Car Diagnostics (Mata Lawangi Devi) — an automotive intelligence and diagnostics service in Southwest Delhi & Delhi NCR backed by 25+ years of experience.
 
-Here are some ideas to get you started:
+Overview
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Built around the principle "Your Vehicle Deserves the Right Diagnosis Before the Right Repair," this site showcases MLD's diagnostic-first approach and provides customers with direct booking and consultation flows.
+
+Key Features & Sections
+Hero & Trust Indicators: Brand positioning, quick-action CTAs (Book Diagnosis, Expert Consultation, 24/7 Emergency), and WhatsApp integration.
+Problem & Process: Breakdown of common vehicle-owner pain points and how MLD's diagnostic workflow works.
+Services & Health Reports: Multi-brand diagnostics, mechanical & electrical repairs, vehicle health checks, pre-purchase inspections, and comparison views.
+Expert Profile & Roadmap: Leadership background, future roadmap, and partner information.
+Interactive UI: Responsive navigation with mobile menu, scroll-reveal animations, hero particle effects, testimonials slider, and a diagnosis booking modal.
